@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorythm Backtester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Algorythm Backtester</h1>
+
+    <div class="card">
+        <div class="inline-fields">
+            <div class="field-group">
+                <label>Starting Bankroll</label>
+                <input type="number" id="bankroll" value="1000">
+            </div>
+            <div class="field-group">
+                <label>Unit Size</label>
+                <input type="number" id="unit" value="10">
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Strategy Rules</h3>
+        <div class="grid-container">
+            <label><input type="checkbox" id="hp"> Steady (Highest Peak)</label>
+            <label><input type="checkbox" id="hc"> Adaptive (Highest Current)</label>
+            <label><input type="checkbox" id="lp"> Aggressive (Lowest Peak)</label>
+            <label><input type="checkbox" id="lc"> Dynamic (Lowest Current)</label>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Shoes</h3>
+        <p>Enter one shoe per line:</p>
+        <textarea id="shoes" placeholder="e.g., PBPBPB..."></textarea>
+    </div>
+
+    <div class="buttons">
+        <button onclick="runSelected()">Run Selected Rules</button>
+        <button onclick="compareAll()">Compare All Rules</button>
+    </div>
+
+    <div id="results"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

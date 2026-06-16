@@ -1,0 +1,110 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0d0d0d;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+}
+
+.container { max-width: 800px; margin: auto; }
+
+h1 { color: #ffd700; text-align: center; margin-bottom: 30px; }
+h3 { color: #cd7f32; margin-top: 0; }
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Shorter Fields Layout */
+.inline-fields { display: flex; gap: 20px; }
+.field-group { flex: 1; }
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background: #262626;
+    border: 1px solid #cd7f32;
+    color: #ffd700;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* 2x2 Grid */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding-top: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    background: #262626;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.buttons { margin-top: 10px; }
+button {
+    padding: 12px 20px;
+    cursor: pointer;
+    background: transparent;
+    color: #ffd700;
+    border: 2px solid #ffd700;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background: #ffd700;
+    color: #111;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden; /* Ensures rounded corners work */
+}
+
+th {
+    background: #333;
+    color: #ffd700; /* Gold */
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    border-bottom: 2px solid #cd7f32; /* Bronze */
+}
+
+td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+    color: #e0e0e0;
+}
+
+/* Zebra striping for better readability */
+tr:nth-child(even) {
+    background: #222;
+}
+
+tr:hover {
+    background: #2d2d2d;
+}
+
+/* Highlight positive profit in gold, negative in a muted red */
+.profit-pos { color: #ffd700; font-weight: bold; }
+.profit-neg { color: #d9534f; font-weight: bold; }
